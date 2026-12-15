@@ -30,4 +30,4 @@ Full-stack developer (React, TypeScript, Node.js, Python/FastAPI) building real,
 
 Open to junior / graduate full-stack developer roles.
 
-Contact: [LinkedIn](https://www.linkedin.com/in/mina125/) · [minahilkamil028@gmail.com](mailto:minahilkamil028@gmail.com)
+Contact: [LinkedIn](https://www.linkedin.com/in/mina125/)
